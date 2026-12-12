@@ -1,1 +1,45 @@
 
+# Environment and configuration
+.env
+.env.*
+!.env.example
+config.local.php
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs
+*.log
+logs/
+
+# Cache and temporary files
+/cache/
+/tmp/
+*.tmp
+*.temp
+
+# Uploaded files (keep folder structure)
+/uploads/*
+!/uploads/.gitkeep
+
+# IDE settings
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.old
+*.orig
+
+# Database backups
+*.sql
+*.sql.zip
+*.sqlite
+*.db
+
